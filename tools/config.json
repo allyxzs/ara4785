@@ -1,0 +1,33 @@
+{
+ "n": 4785,
+ "name": "Performance Art Planner",
+ "function": "Local performance art planner with goals, tasks, deadlines and on-device reminders",
+ "palette": "#e9c46a",
+ "layout": "wings",
+ "port": 47850,
+ "defaults": [
+  54.0,
+  13.5,
+  1.0,
+  8.0
+ ],
+ "result": [
+  40.5,
+  5.06,
+  21.5,
+  25.0
+ ],
+ "inputs": [
+  "Planned performances",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"26\" y=\"26\" width=\"68\" height=\"68\" fill=\"none\" stroke=\"#e9c46a\" stroke-width=\"6\"/><circle cx=\"60\" cy=\"60\" r=\"14\" fill=\"#e9c46a\"/><path d=\"M26 60 h20 M74 60 h20\" stroke=\"#e9c46a\" stroke-width=\"5\"/></svg>"
+}
