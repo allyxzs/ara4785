@@ -1,0 +1,10 @@
+name: ara4785
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Performance Art Planner — Local performance art planner with goals, tasks, deadlines and on-device reminders (ARA 4785, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4785:
+    main: src/main.cr
